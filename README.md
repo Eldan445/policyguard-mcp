@@ -4,6 +4,13 @@
 
 LLMs are probabilistic; financial commitments, cloud mutations, and SaaS contracts cannot be. PolicyGuard sits between any AI agent (MCP, ACP, or AP2) and external execution tools to enforce hard deterministic rules and mint tamper-evident HMAC-SHA256 `IntentReceipts` before funds or irreversible API calls execute.
 
+
+
+
+https://github.com/user-attachments/assets/ceeb4269-8388-452c-a59b-ca2a1b28e518
+
+
+
 ## How It Works
 
 1. **Deterministic Policy Gate:** Intercepts outbound agent tool calls (`approve_saas_purchase`) and enforces hard spend caps, billing-cycle locks, auto-renew bans, refund windows, and vendor allowlists in ~50ms.
